@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-28T01:26:18Z",
-    "timestamp_areas_base": "2026-11-27T21:36:35Z",
+    "timestamp_osm_base": "2026-11-28T23:40:50Z",
+    "timestamp_areas_base": "2026-11-28T20:22:35Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -8474,8 +8474,8 @@
 {
   "type": "node",
   "id": 14079932000,
-  "lat": 22.2792458,
-  "lon": 114.2294051,
+  "lat": 22.2791827,
+  "lon": 114.2294426,
   "tags": {
     "railway": "subway_entrance",
     "ref": "B"
