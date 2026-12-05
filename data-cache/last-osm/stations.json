@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-03T19:30:51Z",
+    "timestamp_osm_base": "2026-12-05T00:57:06Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2773,12 +2773,13 @@
     "name": "福保",
     "name:en": "Futian Bonded Area",
     "name:zh": "福保",
+    "name:zh-Hans": "福保",
+    "name:zh-Hant": "福保",
     "operator": "深圳地铁运营集团有限公司",
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q28152959"
+    "subway": "yes"
   }
 },
 {
