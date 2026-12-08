@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-07T00:12:13Z",
+    "timestamp_osm_base": "2026-12-08T06:06:50Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -875,8 +875,8 @@
 {
   "type": "node",
   "id": 5444489721,
-  "lat": 22.2644535,
-  "lon": 114.2370440,
+  "lat": 22.2646066,
+  "lon": 114.2371368,
   "tags": {
     "brand": "港鐵 MTR",
     "brand:en": "MTR",

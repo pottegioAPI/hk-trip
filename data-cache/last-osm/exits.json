@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-07T00:12:13Z",
-    "timestamp_areas_base": "2026-12-06T21:32:35Z",
+    "timestamp_osm_base": "2026-12-08T06:05:49Z",
+    "timestamp_areas_base": "2026-12-08T00:56:03Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5757,8 +5757,8 @@
 {
   "type": "node",
   "id": 5640765557,
-  "lat": 22.2653959,
-  "lon": 114.2374361,
+  "lat": 22.2653957,
+  "lon": 114.2374358,
   "tags": {
     "name": "怡翠苑 Yee Tsui Court",
     "name:en": "Yee Tsui Court",
