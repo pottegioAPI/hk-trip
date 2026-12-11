@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-10T07:39:38Z",
+    "timestamp_osm_base": "2026-12-11T09:14:48Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -84,9 +84,7 @@
     "start_date": "2009-07-26",
     "station": "subway",
     "subway": "yes",
-    "wheelchair": "yes",
-    "wikidata": "Q718069",
-    "wikipedia": "zh:康城站 (香港)"
+    "wheelchair": "yes"
   }
 },
 {
@@ -207,8 +205,7 @@
     "station": "subway",
     "subway": "yes",
     "wheelchair": "yes",
-    "wikidata": "Q996696",
-    "wikipedia": "zh:九龍塘站 (香港)"
+    "wikipedia": "zh:九龍塘站"
   }
 },
 {
@@ -1118,9 +1115,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q5510524",
-    "wikipedia": "zh:福田站 (深圳地铁)"
+    "subway": "yes"
   }
 },
 {
@@ -1252,9 +1247,7 @@
     "ref": "HAH",
     "ref:note": "Common use in MTR app indoor navigation labels, station shop units, etc",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q838855",
-    "wikipedia": "zh:坑口站 (香港)"
+    "subway": "yes"
   }
 },
 {
@@ -1274,9 +1267,7 @@
     "ref:note": "Common use in MTR app indoor navigation labels, station shop units, etc",
     "station": "subway",
     "subway": "yes",
-    "wheelchair": "yes",
-    "wikidata": "Q839614",
-    "wikipedia": "zh:油塘站"
+    "wheelchair": "yes"
   }
 },
 {
@@ -1431,9 +1422,7 @@
     "ref": "SUN",
     "ref:note": "Common use in MTR app indoor navigation labels, station shop units, etc",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q837626",
-    "wikipedia": "zh:欣澳站"
+    "subway": "yes"
   }
 },
 {
@@ -1565,9 +1554,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q6125779",
-    "wikipedia": "zh:科學館站"
+    "subway": "yes"
   }
 },
 {
@@ -2034,9 +2021,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q5521287",
-    "wikipedia": "zh:岗厦北站"
+    "subway": "yes"
   }
 },
 {
@@ -2224,9 +2209,7 @@
     "railway": "station",
     "station": "subway",
     "subway": "yes",
-    "website": "https://www.szmc.net/page/en/stations.html?xl=1&code=0109",
-    "wikidata": "Q841841",
-    "wikipedia": "zh:購物公園站"
+    "website": "https://www.szmc.net/page/en/stations.html?xl=1&code=0109"
   }
 },
 {
@@ -2614,9 +2597,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q5940554",
-    "wikipedia": "zh:莲花村站"
+    "subway": "yes"
   }
 },
 {
@@ -2672,8 +2653,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q868734"
+    "subway": "yes"
   }
 },
 {
@@ -2838,9 +2818,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q841841",
-    "wikipedia": "zh:購物公園站"
+    "subway": "yes"
   }
 },
 {
@@ -2856,9 +2834,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q5942202",
-    "wikipedia": "zh:通新岭站"
+    "subway": "yes"
   }
 },
 {
@@ -2972,9 +2948,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q27825810",
-    "wikipedia": "zh:八卦岭站"
+    "subway": "yes"
   }
 },
 {
@@ -3028,9 +3002,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q6125779",
-    "wikipedia": "zh:科學館站"
+    "subway": "yes"
   }
 },
 {
@@ -3189,9 +3161,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q27825810",
-    "wikipedia": "zh:八卦岭站"
+    "subway": "yes"
   }
 },
 {
@@ -3340,9 +3310,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q5895901",
-    "wikipedia": "zh:紅嶺站"
+    "subway": "yes"
   }
 },
 {
@@ -3616,9 +3584,7 @@
     "public_transport": "station",
     "railway": "station",
     "station": "subway",
-    "subway": "yes",
-    "wikidata": "Q5895901",
-    "wikipedia": "zh:紅嶺站"
+    "subway": "yes"
   }
 },
 {
@@ -4369,7 +4335,6 @@
     "subway": "yes",
     "tracks": "2",
     "wheelchair": "yes",
-    "wikidata": "Q996447",
     "wikipedia": "zh:美孚站"
   }
 },
@@ -6830,7 +6795,6 @@
     "name": "何文田 Ho Man Tin",
     "name:en": "Ho Man Tin",
     "name:ko": "호만틴",
-    "name:ru": "Хоманьтхинь",
     "name:zh": "何文田",
     "network": "港鐵 MTR",
     "network:en": "MTR",
