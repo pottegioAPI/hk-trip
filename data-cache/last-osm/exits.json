@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-20T21:35:36Z",
-    "timestamp_areas_base": "2026-12-20T18:48:36Z",
+    "timestamp_osm_base": "2026-05-31T22:37:44Z",
+    "timestamp_areas_base": "2026-05-31T22:37:44Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -34,9 +34,10 @@
     "name": "維多利亞公園 Victoria Park",
     "name:en": "Victoria Park",
     "name:zh": "維多利亞公園",
+    "name:zh-Hans": "维多利亚公园",
+    "name:zh-Hant": "維多利亞公園",
     "railway": "subway_entrance",
     "ref": "E",
-    "steps": "only",
     "wheelchair": "no"
   }
 },
@@ -61,6 +62,15 @@
     "railway": "subway_entrance",
     "ref": "A",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 253289413,
+  "lat": 22.2790119,
+  "lon": 114.2293173,
+  "tags": {
+    "railway": "subway_entrance"
   }
 },
 {
@@ -241,35 +251,30 @@
   "lat": 22.2805978,
   "lon": 114.1842425,
   "tags": {
-    "elevator": "no",
-    "escalator": "yes",
+    "building:entrance": "no",
     "name": "崇光百貨 SOGO",
     "name:en": "SOGO",
     "name:zh": "崇光百貨",
+    "name:zh-Hans": "崇光百货",
+    "name:zh-Hant": "崇光百貨",
     "railway": "subway_entrance",
     "ref": "D1",
-    "steps": "yes",
     "wheelchair": "no"
   }
 },
 {
   "type": "node",
   "id": 1012176526,
-  "lat": 22.2798816,
-  "lon": 114.1844197,
+  "lat": 22.2798881,
+  "lon": 114.1844365,
   "tags": {
-    "name": "希慎廣場 Hysan Place",
-    "name:en": "Hysan Place",
-    "name:zh": "希慎廣場",
-    "old_name": "渣甸坊 Jardine's Crescent",
-    "old_name:en": "Jardine's Crescent",
-    "old_name:zh": "渣甸坊",
+    "name": "渣甸坊 Jardine's Crescent",
+    "name:en": "Jardine's Crescent",
+    "name:zh": "渣甸坊",
+    "name:zh-Hans": "渣甸坊",
+    "name:zh-Hant": "渣甸坊",
     "railway": "subway_entrance",
     "ref": "F1",
-    "steps": "only",
-    "was:name": "渣甸坊 Jardine's Crescent",
-    "was:name:en": "Jardine's Crescent",
-    "was:name:zh": "渣甸坊",
     "wheelchair": "no"
   }
 },
@@ -336,15 +341,14 @@
   "tags": {
     "noref": "yes",
     "railway": "subway_entrance",
-    "was:ref": "B3",
-    "wheelchair": "yes"
+    "was:ref": "B3"
   }
 },
 {
   "type": "node",
   "id": 1189559651,
-  "lat": 22.2973066,
-  "lon": 114.1762229,
+  "lat": 22.2973001,
+  "lon": 114.1762512,
   "tags": {
     "railway": "subway_entrance",
     "ref": "P2"
@@ -618,8 +622,8 @@
 {
   "type": "node",
   "id": 1295864438,
-  "lat": 22.3184881,
-  "lon": 114.1601228,
+  "lat": 22.3186308,
+  "lon": 114.1605256,
   "tags": {
     "name": "滙豐中心二及三座 HSBC Center Towers 2 & 3",
     "name:en": "HSBC Center Towers 2 & 3",
@@ -787,17 +791,6 @@
 },
 {
   "type": "node",
-  "id": 1561111108,
-  "lat": 22.3563493,
-  "lon": 114.1273000,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "C",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 1597620669,
   "lat": 22.4442524,
   "lon": 114.1708013,
@@ -819,16 +812,6 @@
     "railway": "subway_entrance",
     "ref": "G",
     "wheelchair": "no"
-  }
-},
-{
-  "type": "node",
-  "id": 1640472762,
-  "lat": 22.3183829,
-  "lon": 114.1598281,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "A"
   }
 },
 {
@@ -870,13 +853,12 @@
 {
   "type": "node",
   "id": 1704465153,
-  "lat": 22.3571148,
-  "lon": 114.1278706,
+  "lat": 22.3571330,
+  "lon": 114.1278752,
   "tags": {
     "entrance": "yes",
     "railway": "subway_entrance",
-    "ref": "E",
-    "wheelchair": "no"
+    "ref": "E"
   }
 },
 {
@@ -893,9 +875,10 @@
 {
   "type": "node",
   "id": 1737253258,
-  "lat": 22.3179216,
-  "lon": 114.1609513,
+  "lat": 22.3181685,
+  "lon": 114.1612656,
   "tags": {
+    "entrance": "yes",
     "name": "海桃灣 Florient Rise",
     "name:en": "Florient Rise",
     "name:zh": "海桃灣",
@@ -1160,8 +1143,7 @@
   "lon": 114.2599109,
   "tags": {
     "railway": "subway_entrance",
-    "ref": "C",
-    "wheelchair": "yes"
+    "ref": "C"
   }
 },
 {
@@ -1368,8 +1350,8 @@
 {
   "type": "node",
   "id": 2028019506,
-  "lat": 22.4342941,
-  "lon": 114.0639191,
+  "lat": 22.4343131,
+  "lon": 114.0639519,
   "tags": {
     "name": "錦莆路 Kam Po Road",
     "name:en": "Kam Po Road",
@@ -1382,8 +1364,8 @@
 {
   "type": "node",
   "id": 2028019587,
-  "lat": 22.4341732,
-  "lon": 114.0637156,
+  "lat": 22.4341584,
+  "lon": 114.0636915,
   "tags": {
     "name": "錦河路 Kam Ho Road",
     "name:en": "Kam Ho Road",
@@ -1396,8 +1378,8 @@
 {
   "type": "node",
   "id": 2028025892,
-  "lat": 22.4355136,
-  "lon": 114.0630537,
+  "lat": 22.4355296,
+  "lon": 114.0630862,
   "tags": {
     "name": "錦上路 Kam Sheung Road",
     "name:en": "Kam Sheung Road",
@@ -1410,8 +1392,8 @@
 {
   "type": "node",
   "id": 2028025893,
-  "lat": 22.4353897,
-  "lon": 114.0628534,
+  "lat": 22.4353707,
+  "lon": 114.0628458,
   "tags": {
     "name": "港鐵錦田大樓 MTR Kam Tin Building",
     "name:en": "MTR Kam Tin Building",
@@ -1475,8 +1457,8 @@
 {
   "type": "node",
   "id": 2078621332,
-  "lat": 22.3165635,
-  "lon": 113.9364765,
+  "lat": 22.3164648,
+  "lon": 113.9365117,
   "tags": {
     "railway": "subway_entrance",
     "ref": "G"
@@ -1484,13 +1466,22 @@
 },
 {
   "type": "node",
-  "id": 2093151958,
-  "lat": 22.3572174,
-  "lon": 114.1282329,
+  "id": 2093151954,
+  "lat": 22.3573828,
+  "lon": 114.1280643,
   "tags": {
     "railway": "subway_entrance",
-    "ref": "A",
-    "wheelchair": "no"
+    "ref": "D"
+  }
+},
+{
+  "type": "node",
+  "id": 2093151958,
+  "lat": 22.3572648,
+  "lon": 114.1282665,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A"
   }
 },
 {
@@ -1522,8 +1513,6 @@
     "name": "香港中文大學 Chinese University of Hong Kong",
     "name:en": "Chinese University of Hong Kong",
     "name:zh": "香港中文大學",
-    "name:zh-Hans": "香港中文大学",
-    "name:zh-Hant": "香港中文大學",
     "railway": "subway_entrance",
     "ref": "A",
     "wheelchair": "no"
@@ -1538,8 +1527,6 @@
     "name": "綜合教學樓 Integrated Teaching Blocks",
     "name:en": "Integrated Teaching Blocks",
     "name:zh": "綜合教學樓",
-    "name:zh-Hans": "综合教学楼",
-    "name:zh-Hant": "綜合教學樓",
     "railway": "subway_entrance",
     "ref": "D",
     "wheelchair": "yes"
@@ -1579,8 +1566,7 @@
   "lon": 114.1572266,
   "tags": {
     "railway": "subway_entrance",
-    "ref": "A1",
-    "wheelchair": "no"
+    "ref": "A1"
   }
 },
 {
@@ -1801,8 +1787,7 @@
   "tags": {
     "noref": "yes",
     "railway": "subway_entrance",
-    "was:ref": "B2",
-    "wheelchair": "no"
+    "was:ref": "B2"
   }
 },
 {
@@ -1823,8 +1808,7 @@
   "tags": {
     "noref": "yes",
     "railway": "subway_entrance",
-    "was:ref": "B1",
-    "wheelchair": "no"
+    "was:ref": "B1"
   }
 },
 {
@@ -1855,8 +1839,8 @@
 {
   "type": "node",
   "id": 2387406267,
-  "lat": 22.2788449,
-  "lon": 114.2296833,
+  "lat": 22.2788325,
+  "lon": 114.2297429,
   "tags": {
     "railway": "subway_entrance",
     "ref": "C"
@@ -1865,8 +1849,8 @@
 {
   "type": "node",
   "id": 2387406268,
-  "lat": 22.2795168,
-  "lon": 114.2282779,
+  "lat": 22.2795218,
+  "lon": 114.2282746,
   "tags": {
     "railway": "subway_entrance",
     "ref": "B3"
@@ -1875,8 +1859,8 @@
 {
   "type": "node",
   "id": 2387406271,
-  "lat": 22.2797320,
-  "lon": 114.2288265,
+  "lat": 22.2797450,
+  "lon": 114.2288415,
   "tags": {
     "railway": "subway_entrance",
     "ref": "D2"
@@ -1885,8 +1869,8 @@
 {
   "type": "node",
   "id": 2387406272,
-  "lat": 22.2787056,
-  "lon": 114.2286339,
+  "lat": 22.2786931,
+  "lon": 114.2286872,
   "tags": {
     "railway": "subway_entrance",
     "ref": "A2"
@@ -1895,8 +1879,8 @@
 {
   "type": "node",
   "id": 2387406274,
-  "lat": 22.2798213,
-  "lon": 114.2298711,
+  "lat": 22.2798298,
+  "lon": 114.2298752,
   "tags": {
     "railway": "subway_entrance",
     "ref": "B2"
@@ -1905,8 +1889,8 @@
 {
   "type": "node",
   "id": 2387406276,
-  "lat": 22.2786537,
-  "lon": 114.2281666,
+  "lat": 22.2786540,
+  "lon": 114.2281665,
   "tags": {
     "railway": "subway_entrance",
     "ref": "A3"
@@ -1915,8 +1899,8 @@
 {
   "type": "node",
   "id": 2387406277,
-  "lat": 22.2789503,
-  "lon": 114.2286867,
+  "lat": 22.2789428,
+  "lon": 114.2287402,
   "tags": {
     "railway": "subway_entrance",
     "ref": "A1"
@@ -1925,8 +1909,8 @@
 {
   "type": "node",
   "id": 2387406278,
-  "lat": 22.2804482,
-  "lon": 114.2298235,
+  "lat": 22.2804567,
+  "lon": 114.2298264,
   "tags": {
     "railway": "subway_entrance",
     "ref": "D1"
@@ -1935,8 +1919,8 @@
 {
   "type": "node",
   "id": 2387406279,
-  "lat": 22.2791652,
-  "lon": 114.2296884,
+  "lat": 22.2791856,
+  "lon": 114.2297436,
   "tags": {
     "railway": "subway_entrance",
     "ref": "B1"
@@ -1945,8 +1929,8 @@
 {
   "type": "node",
   "id": 2403562276,
-  "lat": 22.3961984,
-  "lon": 113.9736564,
+  "lat": 22.3961262,
+  "lon": 113.9736361,
   "tags": {
     "entrance": "yes",
     "exit": "yes",
@@ -2392,8 +2376,8 @@
 {
   "type": "node",
   "id": 2435280359,
-  "lat": 22.3965370,
-  "lon": 113.9734609,
+  "lat": 22.3965739,
+  "lon": 113.9734539,
   "tags": {
     "name": "的士站 Taxi Stand",
     "name:en": "Taxi Stand",
@@ -2408,8 +2392,8 @@
 {
   "type": "node",
   "id": 2435280360,
-  "lat": 22.3962515,
-  "lon": 113.9734656,
+  "lat": 22.3965479,
+  "lon": 113.9735773,
   "tags": {
     "name": "輕鐵河田站 Light Rail Ho Tin Stop",
     "name:en": "Light Rail Ho Tin Stop",
@@ -2456,8 +2440,8 @@
 {
   "type": "node",
   "id": 2435303321,
-  "lat": 22.4117924,
-  "lon": 113.9786487,
+  "lat": 22.4118057,
+  "lon": 113.9786941,
   "tags": {
     "name": "輕鐵兆康站 Light Rail Siu Hong Stop",
     "name:en": "Light Rail Siu Hong Stop",
@@ -2472,8 +2456,8 @@
 {
   "type": "node",
   "id": 2435303322,
-  "lat": 22.4119979,
-  "lon": 113.9787096,
+  "lat": 22.4119743,
+  "lon": 113.9787388,
   "tags": {
     "name": "輕鐵兆康站 Light Rail Siu Hong Stop",
     "name:en": "Light Rail Siu Hong Stop",
@@ -2488,8 +2472,8 @@
 {
   "type": "node",
   "id": 2435303323,
-  "lat": 22.4120548,
-  "lon": 113.9786575,
+  "lat": 22.4120404,
+  "lon": 113.9786554,
   "tags": {
     "name": "失物及學生乘車優惠計劃辦事處 Lost Property and Concessionary Travel Office",
     "name:en": "Lost Property and Concessionary Travel Office",
@@ -2504,8 +2488,8 @@
 {
   "type": "node",
   "id": 2435303324,
-  "lat": 22.4119996,
-  "lon": 113.9781976,
+  "lat": 22.4118872,
+  "lon": 113.9781910,
   "tags": {
     "name": "兆康苑 Siu Hong Court",
     "name:en": "Siu Hong Court",
@@ -2520,8 +2504,8 @@
 {
   "type": "node",
   "id": 2435303325,
-  "lat": 22.4120521,
-  "lon": 113.9781160,
+  "lat": 22.4120424,
+  "lon": 113.9781205,
   "tags": {
     "name": "兆康苑 Siu Hong Court",
     "name:en": "Siu Hong Court",
@@ -2536,8 +2520,8 @@
 {
   "type": "node",
   "id": 2435303326,
-  "lat": 22.4120526,
-  "lon": 113.9782132,
+  "lat": 22.4121328,
+  "lon": 113.9782456,
   "tags": {
     "name": "兆康苑 Siu Hong Court",
     "name:en": "Siu Hong Court",
@@ -2628,8 +2612,8 @@
 {
   "type": "node",
   "id": 2435335628,
-  "lat": 22.4495469,
-  "lon": 114.0058728,
+  "lat": 22.4494368,
+  "lon": 114.0058050,
   "tags": {
     "name": "輕鐵天水圍站 Light Rail Tin Shui Wai Stop",
     "name:en": "Light Rail Tin Shui Wai Stop",
@@ -2642,8 +2626,8 @@
 {
   "type": "node",
   "id": 2435335629,
-  "lat": 22.4494756,
-  "lon": 114.0059690,
+  "lat": 22.4493678,
+  "lon": 114.0058799,
   "tags": {
     "name": "輕鐵天水圍站 Light Rail Tin Shui Wai Stop",
     "name:en": "Light Rail Tin Shui Wai Stop",
@@ -2656,8 +2640,8 @@
 {
   "type": "node",
   "id": 2435335630,
-  "lat": 22.4493443,
-  "lon": 114.0061366,
+  "lat": 22.4492686,
+  "lon": 114.0059889,
   "tags": {
     "name": "聚星樓 Tsui Sing Lau",
     "name:en": "Tsui Sing Lau",
@@ -2866,8 +2850,8 @@
 {
   "type": "node",
   "id": 2441044910,
-  "lat": 22.2969652,
-  "lon": 114.1761727,
+  "lat": 22.2969579,
+  "lon": 114.1761709,
   "tags": {
     "railway": "subway_entrance",
     "ref": "P1"
@@ -3240,8 +3224,8 @@
 {
   "type": "node",
   "id": 2555337840,
-  "lat": 22.2810152,
-  "lon": 114.1609802,
+  "lat": 22.2810502,
+  "lon": 114.1608887,
   "tags": {
     "name": "遮打花園 Chater Garden",
     "name:en": "Chater Garden",
@@ -3677,6 +3661,7 @@
     "elevator": "only",
     "highway": "elevator",
     "railway": "subway_entrance",
+    "ref": "D",
     "wheelchair": "yes"
   }
 },
@@ -3687,17 +3672,15 @@
   "lon": 114.1843136,
   "tags": {
     "door": "no",
-    "elevator": "no",
     "entrance": "yes",
-    "indoor": "yes",
     "level": "-1",
-    "location": "underground",
     "name": "崇光百貨 SOGO",
     "name:en": "SOGO",
     "name:zh": "崇光百貨",
+    "name:zh-Hans": "崇光百货",
+    "name:zh-Hant": "崇光百貨",
     "railway": "subway_entrance",
     "ref": "D3",
-    "tunnel": "yes",
     "wheelchair": "no"
   }
 },
@@ -3708,17 +3691,15 @@
   "lon": 114.1841881,
   "tags": {
     "door": "no",
-    "elevator": "no",
     "entrance": "yes",
-    "indoor": "yes",
     "level": "-1",
-    "location": "underground",
     "name": "崇光百貨 SOGO",
     "name:en": "SOGO",
     "name:zh": "崇光百貨",
+    "name:zh-Hans": "崇光百货",
+    "name:zh-Hant": "崇光百貨",
     "railway": "subway_entrance",
     "ref": "D4",
-    "tunnel": "yes",
     "wheelchair": "no"
   }
 },
@@ -3733,7 +3714,7 @@
     "name:zh": "維多利亞公園",
     "railway": "subway_entrance",
     "ref": "A1",
-    "wheelchair": "no"
+    "wheelchair": "yes"
   }
 },
 {
@@ -3767,10 +3748,9 @@
 {
   "type": "node",
   "id": 2578067189,
-  "lat": 22.3151536,
-  "lon": 113.9364445,
+  "lat": 22.3152860,
+  "lon": 113.9366147,
   "tags": {
-    "layer": "2",
     "railway": "subway_entrance",
     "ref": "A"
   }
@@ -3778,10 +3758,9 @@
 {
   "type": "node",
   "id": 2578067190,
-  "lat": 22.3157819,
-  "lon": 113.9362190,
+  "lat": 22.3158620,
+  "lon": 113.9363996,
   "tags": {
-    "layer": "2",
     "railway": "subway_entrance",
     "ref": "B"
   }
@@ -3789,8 +3768,8 @@
 {
   "type": "node",
   "id": 2578067192,
-  "lat": 22.3153736,
-  "lon": 113.9369163,
+  "lat": 22.3154305,
+  "lon": 113.9369015,
   "tags": {
     "railway": "subway_entrance",
     "ref": "F"
@@ -3799,10 +3778,9 @@
 {
   "type": "node",
   "id": 2578067196,
-  "lat": 22.3164244,
-  "lon": 113.9359829,
+  "lat": 22.3164718,
+  "lon": 113.9361718,
   "tags": {
-    "layer": "2",
     "railway": "subway_entrance",
     "ref": "C"
   }
@@ -4241,23 +4219,23 @@
 {
   "type": "node",
   "id": 3230266823,
-  "lat": 22.3171217,
-  "lon": 114.1613451,
+  "lat": 22.3170111,
+  "lon": 114.1611573,
   "tags": {
     "name": "櫻桃街 Cherry Street",
     "name:en": "Cherry Street",
     "name:zh": "櫻桃街",
     "railway": "subway_entrance",
-    "ref": "D1",
-    "wheelchair": "yes"
+    "ref": "D1"
   }
 },
 {
   "type": "node",
   "id": 3230266824,
   "lat": 22.3180412,
-  "lon": 114.1610245,
+  "lon": 114.1610183,
   "tags": {
+    "entrance": "yes",
     "name": "櫻桃街 Cherry Street",
     "name:en": "Cherry Street",
     "name:zh": "櫻桃街",
@@ -4268,14 +4246,13 @@
 {
   "type": "node",
   "id": 3230266841,
-  "lat": 22.3181890,
-  "lon": 114.1610319,
+  "lat": 22.3180637,
+  "lon": 114.1609399,
   "tags": {
-    "entrance": "yes",
+    "fixme": "Alignment",
     "name": "滙豐中心一座 HSBC Center Tower 1",
     "name:en": "HSBC Center Tower 1",
     "name:zh": "滙豐中心一座",
-    "note": "office entrance",
     "railway": "subway_entrance",
     "ref": "C4"
   }
@@ -4283,9 +4260,10 @@
 {
   "type": "node",
   "id": 3230266842,
-  "lat": 22.3183909,
-  "lon": 114.1606939,
+  "lat": 22.3180212,
+  "lon": 114.1607850,
   "tags": {
+    "fixme": "Alignment",
     "name": "滙豐中心二及三座 HSBC Center Towers 2 & 3",
     "name:en": "HSBC Center Towers 2 & 3",
     "name:zh": "滙豐中心二及三座",
@@ -4296,22 +4274,21 @@
 {
   "type": "node",
   "id": 3230266847,
-  "lat": 22.3166901,
-  "lon": 114.1611467,
+  "lat": 22.3168848,
+  "lon": 114.1610812,
   "tags": {
     "name": "連翔道 Lin Cheung Road",
     "name:en": "Lin Cheung Road",
     "name:zh": "連翔道",
     "railway": "subway_entrance",
-    "ref": "D2",
-    "wheelchair": "limited"
+    "ref": "D2"
   }
 },
 {
   "type": "node",
   "id": 3230273785,
-  "lat": 22.3169601,
-  "lon": 114.1610689,
+  "lat": 22.3169423,
+  "lon": 114.1611126,
   "tags": {
     "name": "奧海城2、3期 Olympic City 2 & 3",
     "name:en": "Olympic City 2 & 3",
@@ -4324,9 +4301,10 @@
 {
   "type": "node",
   "id": 3230273804,
-  "lat": 22.3183775,
-  "lon": 114.1606786,
+  "lat": 22.3183499,
+  "lon": 114.1606483,
   "tags": {
+    "fixme": "Alignment",
     "name": "深旺道 Sham Mong Road",
     "name:en": "Sham Mong Road",
     "name:zh": "深旺道",
@@ -4351,9 +4329,6 @@
   "lat": 22.3370879,
   "lon": 114.1762546,
   "tags": {
-    "name": "F",
-    "name:en": "F",
-    "name:zh": "F",
     "railway": "subway_entrance",
     "ref": "F",
     "toilets:wheelchair": "yes",
@@ -4619,7 +4594,7 @@
     "name:zh": "麗城花園",
     "railway": "subway_entrance",
     "ref": "B1",
-    "wheelchair": "no"
+    "wheelchair": "yes"
   }
 },
 {
@@ -4744,8 +4719,8 @@
 {
   "type": "node",
   "id": 3924716010,
-  "lat": 22.3043053,
-  "lon": 114.1712072,
+  "lat": 22.3042792,
+  "lon": 114.1712090,
   "tags": {
     "addr:street": "庇利金街 Pilkem Street",
     "addr:street:en": "Pilkem Street",
@@ -4779,9 +4754,6 @@
   "lat": 22.3370233,
   "lon": 114.1756454,
   "tags": {
-    "name": "H",
-    "name:en": "H",
-    "name:zh": "H",
     "railway": "subway_entrance",
     "ref": "H"
   }
@@ -4792,9 +4764,6 @@
   "lat": 22.3369609,
   "lon": 114.1755307,
   "tags": {
-    "name": "C1",
-    "name:en": "C1",
-    "name:zh": "C1",
     "railway": "subway_entrance",
     "ref": "C1"
   }
@@ -4805,9 +4774,6 @@
   "lat": 22.3366796,
   "lon": 114.1754928,
   "tags": {
-    "name": "C2",
-    "name:en": "C2",
-    "name:zh": "C2",
     "railway": "subway_entrance",
     "ref": "C2"
   }
@@ -4818,9 +4784,6 @@
   "lat": 22.3371286,
   "lon": 114.1759267,
   "tags": {
-    "name": "G2",
-    "name:en": "G2",
-    "name:zh": "G2",
     "railway": "subway_entrance",
     "ref": "G2"
   }
@@ -4831,9 +4794,6 @@
   "lat": 22.3370297,
   "lon": 114.1759802,
   "tags": {
-    "name": "G1",
-    "name:en": "G1",
-    "name:zh": "G1",
     "railway": "subway_entrance",
     "ref": "G1"
   }
@@ -4844,9 +4804,6 @@
   "lat": 22.3369681,
   "lon": 114.1765532,
   "tags": {
-    "name": "B",
-    "name:en": "B",
-    "name:zh": "B",
     "railway": "subway_entrance",
     "ref": "B"
   }
@@ -4857,9 +4814,6 @@
   "lat": 22.3364815,
   "lon": 114.1765237,
   "tags": {
-    "name": "D",
-    "name:en": "D",
-    "name:zh": "D",
     "railway": "subway_entrance",
     "ref": "D"
   }
@@ -4870,9 +4824,6 @@
   "lat": 22.3366639,
   "lon": 114.1775564,
   "tags": {
-    "name": "E",
-    "name:en": "E",
-    "name:zh": "E",
     "railway": "subway_entrance",
     "ref": "E"
   }
@@ -4883,9 +4834,6 @@
   "lat": 22.3368954,
   "lon": 114.1777640,
   "tags": {
-    "name": "A1",
-    "name:en": "A1",
-    "name:zh": "A1",
     "railway": "subway_entrance",
     "ref": "A1"
   }
@@ -4896,9 +4844,6 @@
   "lat": 22.3368890,
   "lon": 114.1779842,
   "tags": {
-    "name": "A2",
-    "name:en": "A2",
-    "name:zh": "A2",
     "railway": "subway_entrance",
     "ref": "A2"
   }
@@ -5072,10 +5017,6 @@
   "lat": 22.3232827,
   "lon": 114.1726344,
   "tags": {
-    "door": "no",
-    "entrance": "yes",
-    "exit": "yes",
-    "indoor": "yes",
     "railway": "subway_entrance",
     "ref": "D"
   }
@@ -5191,8 +5132,8 @@
 {
   "type": "node",
   "id": 4276009233,
-  "lat": 22.3043235,
-  "lon": 114.1714921,
+  "lat": 22.3042917,
+  "lon": 114.1714978,
   "tags": {
     "addr:street": "寶靈街 Bowring Street",
     "addr:street:en": "Bowring Street",
@@ -5223,8 +5164,7 @@
   "lon": 114.1834589,
   "tags": {
     "railway": "subway_entrance",
-    "ref": "A1",
-    "wheelchair": "yes"
+    "ref": "A1"
   }
 },
 {
@@ -5235,8 +5175,7 @@
   "tags": {
     "entrance": "yes",
     "railway": "subway_entrance",
-    "ref": "B2",
-    "wheelchair": "yes"
+    "ref": "B2"
   }
 },
 {
@@ -5247,8 +5186,7 @@
   "tags": {
     "entrance": "yes",
     "railway": "subway_entrance",
-    "ref": "B1",
-    "wheelchair": "yes"
+    "ref": "B1"
   }
 },
 {
@@ -5457,6 +5395,24 @@
 },
 {
   "type": "node",
+  "id": 4748913200,
+  "lat": 22.4120630,
+  "lon": 113.9782400,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 4748913201,
+  "lat": 22.4119751,
+  "lon": 113.9781954,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
   "id": 4793044337,
   "lat": 22.4510239,
   "lon": 114.1613482,
@@ -5508,8 +5464,8 @@
 {
   "type": "node",
   "id": 5093611287,
-  "lat": 22.2895009,
-  "lon": 113.9415262,
+  "lat": 22.2895782,
+  "lon": 113.9416617,
   "tags": {
     "name": "東薈城名店倉 Citygate Outlets",
     "name:en": "Citygate Outlets",
@@ -5536,8 +5492,8 @@
 {
   "type": "node",
   "id": 5093611289,
-  "lat": 22.2889151,
-  "lon": 113.9411657,
+  "lat": 22.2888783,
+  "lon": 113.9412041,
   "tags": {
     "name": "東堤灣畔 (1至3座) Tung Chung Crescent (Block 1 to 3)",
     "name:en": "Tung Chung Crescent (Block 1 to 3)",
@@ -5557,7 +5513,7 @@
     "railway": "subway_entrance",
     "ref": "A1",
     "steps": "only",
-    "wheelchair": "yes"
+    "wheelchair": "no"
   }
 },
 {
@@ -5592,8 +5548,6 @@
     "name": "香港中文大學 Chinese University of Hong Kong",
     "name:en": "Chinese University of Hong Kong",
     "name:zh": "香港中文大學",
-    "name:zh-Hans": "香港中文大学",
-    "name:zh-Hant": "香港中文大學",
     "railway": "subway_entrance",
     "ref": "C",
     "wheelchair": "no"
@@ -5605,16 +5559,11 @@
   "lat": 22.3038193,
   "lon": 114.1660935,
   "tags": {
-    "door": "yes",
     "entrance": "yes",
-    "entrance:use": "station",
     "exit": "yes",
     "level": "0",
-    "level:ref": "G",
-    "public_transport": "entrance",
     "railway": "subway_entrance",
     "ref": "J",
-    "station": "train",
     "subway": "no",
     "train": "yes"
   }
@@ -5632,7 +5581,6 @@
     "public_transport": "entrance",
     "railway": "subway_entrance",
     "ref": "A",
-    "station": "train",
     "subway": "no",
     "train": "yes"
   }
@@ -5675,7 +5623,6 @@
     "public_transport": "entrance",
     "railway": "subway_entrance",
     "ref": "N",
-    "station": "train",
     "subway": "no",
     "train": "yes"
   }
@@ -5760,8 +5707,8 @@
 {
   "type": "node",
   "id": 5640765557,
-  "lat": 22.2653957,
-  "lon": 114.2374358,
+  "lat": 22.2653959,
+  "lon": 114.2374361,
   "tags": {
     "name": "怡翠苑 Yee Tsui Court",
     "name:en": "Yee Tsui Court",
@@ -5797,16 +5744,13 @@
   "lat": 22.3049443,
   "lon": 114.1656867,
   "tags": {
-    "door": "yes",
     "entrance": "yes",
     "entrance:use": "station",
     "exit": "yes",
     "level": "0",
-    "level:ref": "G",
     "public_transport": "entrance",
     "railway": "subway_entrance",
     "ref": "B",
-    "station": "train",
     "subway": "no",
     "train": "yes"
   }
@@ -5814,18 +5758,16 @@
 {
   "type": "node",
   "id": 5889966299,
-  "lat": 22.3034371,
-  "lon": 114.1642242,
+  "lat": 22.3034434,
+  "lon": 114.1641749,
   "tags": {
     "entrance": "yes",
     "entrance:use": "station",
     "exit": "yes",
     "level": "1",
-    "level:ref": "L1",
     "public_transport": "entrance",
     "railway": "subway_entrance",
     "ref": "M",
-    "station": "train",
     "subway": "no",
     "train": "yes"
   }
@@ -5865,14 +5807,10 @@
   "lon": 114.1659558,
   "tags": {
     "entrance": "yes",
-    "entrance:use": "station",
     "exit": "yes",
     "level": "0",
-    "level:ref": "G",
-    "public_transport": "entrance",
     "railway": "subway_entrance",
     "ref": "H",
-    "station": "train",
     "subway": "no",
     "train": "yes"
   }
@@ -5887,11 +5825,9 @@
     "entrance:use": "station",
     "exit": "yes",
     "level": "0",
-    "level:ref": "G",
     "public_transport": "entrance",
     "railway": "subway_entrance",
     "ref": "F",
-    "station": "train",
     "subway": "no",
     "train": "yes"
   }
@@ -5906,11 +5842,9 @@
     "entrance:use": "station",
     "exit": "yes",
     "level": "0",
-    "level:ref": "G",
     "public_transport": "entrance",
     "railway": "subway_entrance",
     "ref": "D",
-    "station": "train",
     "subway": "no",
     "train": "yes"
   }
@@ -6033,19 +5967,9 @@
   "lat": 22.2858712,
   "lon": 114.2166234,
   "tags": {
-    "abutters": "railway",
     "elevator": "yes",
-    "entrance": "yes",
-    "entrance:use": "station",
-    "escalator": "limited",
-    "exit": "yes",
-    "level": "0",
-    "public_transport": "entrance",
     "railway": "subway_entrance",
-    "ref": "D1",
-    "services": "station",
-    "steps": "yes",
-    "wheelchair": "designated"
+    "ref": "D1"
   }
 },
 {
@@ -6076,33 +6000,20 @@
   "lat": 22.2855492,
   "lon": 114.2171999,
   "tags": {
-    "abutters": "retail;railway",
-    "entrance": "main",
-    "exit": "main",
     "level": "2",
-    "level:ref": "2",
-    "public_transport": "entrance",
     "railway": "subway_entrance",
-    "ref": "E1",
-    "services": "building;station",
-    "subway": "yes"
+    "ref": "E1"
   }
 },
 {
   "type": "node",
   "id": 5921970340,
-  "lat": 22.2858278,
-  "lon": 114.2171117,
+  "lat": 22.2858824,
+  "lon": 114.2171144,
   "tags": {
-    "entrance": "yes",
-    "escalator": "separate",
-    "exit": "yes",
-    "indoor": "yes",
-    "level": "-1",
-    "public_transport": "entrance",
+    "level": "0",
     "railway": "subway_entrance",
-    "ref": "D2",
-    "subway": "yes"
+    "ref": "D2"
   }
 },
 {
@@ -6291,6 +6202,24 @@
 },
 {
   "type": "node",
+  "id": 6605729446,
+  "lat": 22.3583304,
+  "lon": 114.1079661,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 6605729447,
+  "lat": 22.3587131,
+  "lon": 114.1061408,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
   "id": 6629900550,
   "lat": 22.3375557,
   "lon": 114.1483446,
@@ -6319,11 +6248,24 @@
     "name": "澤祥街 Chak Cheung Street",
     "name:en": "Chak Cheung Street",
     "name:zh": "澤祥街",
-    "name:zh-Hans": "泽祥街",
-    "name:zh-Hant": "澤祥街",
     "railway": "subway_entrance",
     "ref": "B",
     "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6825575400,
+  "lat": 22.2804322,
+  "lon": 114.1842454,
+  "tags": {
+    "name": "崇光百貨 SOGO",
+    "name:en": "SOGO",
+    "name:zh": "崇光百貨",
+    "name:zh-Hans": "崇光百货",
+    "name:zh-Hant": "崇光百貨",
+    "railway": "subway_entrance",
+    "ref": "D"
   }
 },
 {
@@ -6418,8 +6360,7 @@
   "lon": 114.2226498,
   "tags": {
     "highway": "elevator",
-    "railway": "subway_entrance",
-    "wheelchair": "yes"
+    "railway": "subway_entrance"
   }
 },
 {
@@ -6501,6 +6442,26 @@
 },
 {
   "type": "node",
+  "id": 7016481520,
+  "lat": 22.3562572,
+  "lon": 114.1275101,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "B"
+  }
+},
+{
+  "type": "node",
+  "id": 7016481521,
+  "lat": 22.3563831,
+  "lon": 114.1273138,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "C"
+  }
+},
+{
+  "type": "node",
   "id": 7018858862,
   "lat": 22.3731474,
   "lon": 114.1182573,
@@ -6525,42 +6486,33 @@
   "lat": 22.2802725,
   "lon": 114.1842570,
   "tags": {
-    "elevator": "no",
-    "escalator": "yes",
+    "building:entrance": "no",
     "name": "崇光百貨 SOGO",
     "name:en": "SOGO",
     "name:zh": "崇光百貨",
+    "name:zh-Hans": "崇光百货",
+    "name:zh-Hant": "崇光百貨",
     "railway": "subway_entrance",
     "ref": "D2",
-    "steps": "yes",
     "wheelchair": "no"
   }
 },
 {
   "type": "node",
   "id": 7060182527,
-  "lat": 22.2799498,
-  "lon": 114.1840900,
+  "lat": 22.2799718,
+  "lon": 114.1840897,
   "tags": {
     "door": "no",
-    "elevator": "no",
     "entrance": "yes",
-    "escalator": "yes",
-    "exit": "yes",
     "level": "-1",
-    "location": "underground",
-    "name": "希慎廣場 Hysan Place",
-    "name:en": "Hysan Place",
-    "name:zh": "希慎廣場",
-    "old_name": "渣甸坊 Jardine's Crescent",
-    "old_name:en": "Jardine's Crescent",
-    "old_name:zh": "渣甸坊",
+    "name": "渣甸坊 Jardine's Crescent",
+    "name:en": "Jardine's Crescent",
+    "name:zh": "渣甸坊",
+    "name:zh-Hans": "渣甸坊",
+    "name:zh-Hant": "渣甸坊",
     "railway": "subway_entrance",
     "ref": "F2",
-    "steps": "yes",
-    "was:name": "渣甸坊 Jardine's Crescent",
-    "was:name:en": "Jardine's Crescent",
-    "was:name:zh": "渣甸坊",
     "wheelchair": "no"
   }
 },
@@ -6738,8 +6690,7 @@
     "railway": "subway_entrance",
     "ref": "D",
     "subway": "no",
-    "train": "yes",
-    "wheelchair": "yes"
+    "train": "yes"
   }
 },
 {
@@ -6862,8 +6813,7 @@
   "tags": {
     "loc_ref": "B",
     "railway": "subway_entrance",
-    "ref": "B",
-    "wheelchair": "no"
+    "ref": "B"
   }
 },
 {
@@ -7081,8 +7031,8 @@
 {
   "type": "node",
   "id": 8974745435,
-  "lat": 22.2957514,
-  "lon": 114.1731635,
+  "lat": 22.2957662,
+  "lon": 114.1731746,
   "tags": {
     "railway": "subway_entrance",
     "ref": "L1"
@@ -7231,8 +7181,8 @@
 {
   "type": "node",
   "id": 9660468950,
-  "lat": 22.3737707,
-  "lon": 114.1172885,
+  "lat": 22.3737706,
+  "lon": 114.1172727,
   "tags": {
     "entrance": "yes",
     "railway": "subway_entrance",
@@ -7328,18 +7278,7 @@
     "name:zh-Hans": "都会駅／城中駅",
     "name:zh-Hant": "都會駅／城中駅",
     "railway": "subway_entrance",
-    "ref": "B",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 9705067986,
-  "lat": 22.3181959,
-  "lon": 114.1591785,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "A1"
+    "ref": "B"
   }
 },
 {
@@ -7538,8 +7477,8 @@
 {
   "type": "node",
   "id": 10211064227,
-  "lat": 22.3676953,
-  "lon": 114.1104722,
+  "lat": 22.3678940,
+  "lon": 114.1106742,
   "tags": {
     "railway": "subway_entrance",
     "ref": "C3"
@@ -7651,8 +7590,8 @@
 {
   "type": "node",
   "id": 10703682000,
-  "lat": 22.3049078,
-  "lon": 114.1610189,
+  "lat": 22.3048867,
+  "lon": 114.1610913,
   "tags": {
     "automated": "yes",
     "automatic_door": "yes",
@@ -7832,17 +7771,6 @@
 },
 {
   "type": "node",
-  "id": 12041459986,
-  "lat": 22.3573372,
-  "lon": 114.1280479,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "D",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 12046189249,
   "lat": 22.3204081,
   "lon": 114.1695071,
@@ -7919,8 +7847,8 @@
 {
   "type": "node",
   "id": 12589966854,
-  "lat": 22.3485854,
-  "lon": 114.1260965,
+  "lat": 22.3485520,
+  "lon": 114.1260978,
   "tags": {
     "railway": "subway_entrance",
     "ref": "C"
@@ -7970,8 +7898,8 @@
 {
   "type": "node",
   "id": 12946984676,
-  "lat": 22.3053261,
-  "lon": 114.1612015,
+  "lat": 22.3053050,
+  "lon": 114.1612739,
   "tags": {
     "automated": "yes",
     "automatic_door": "yes",
@@ -8021,8 +7949,7 @@
   "lon": 114.2098603,
   "tags": {
     "railway": "subway_entrance",
-    "ref": "B",
-    "wheelchair": "limited"
+    "ref": "B"
   }
 },
 {
@@ -8033,8 +7960,7 @@
   "tags": {
     "entrance": "yes",
     "railway": "subway_entrance",
-    "ref": "B",
-    "wheelchair": "yes"
+    "ref": "B"
   }
 },
 {
@@ -8205,383 +8131,6 @@
     "railway": "subway_entrance",
     "ref": "D",
     "wheelchair": "no"
-  }
-},
-{
-  "type": "node",
-  "id": 13905228792,
-  "lat": 22.3581141,
-  "lon": 114.1063760,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "C"
-  }
-},
-{
-  "type": "node",
-  "id": 13905228800,
-  "lat": 22.3580081,
-  "lon": 114.1069967,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "C"
-  }
-},
-{
-  "type": "node",
-  "id": 13905248203,
-  "lat": 22.3583988,
-  "lon": 114.1069198,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "B"
-  }
-},
-{
-  "type": "node",
-  "id": 13905248205,
-  "lat": 22.3590098,
-  "lon": 114.1071068,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "A2"
-  }
-},
-{
-  "type": "node",
-  "id": 13905248223,
-  "lat": 22.3586695,
-  "lon": 114.1072002,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "F"
-  }
-},
-{
-  "type": "node",
-  "id": 13905248224,
-  "lat": 22.3586522,
-  "lon": 114.1071953,
-  "tags": {
-    "access": "permissive",
-    "note": "Marks & Spencer",
-    "railway": "subway_entrance",
-    "ref": "G"
-  }
-},
-{
-  "type": "node",
-  "id": 13905248225,
-  "lat": 22.3591139,
-  "lon": 114.1069765,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "A1"
-  }
-},
-{
-  "type": "node",
-  "id": 13905248229,
-  "lat": 22.3589419,
-  "lon": 114.1069346,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "A"
-  }
-},
-{
-  "type": "node",
-  "id": 13905248232,
-  "lat": 22.3582067,
-  "lon": 114.1067118,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "C"
-  }
-},
-{
-  "type": "node",
-  "id": 13909377256,
-  "lat": 22.3151980,
-  "lon": 113.9364290,
-  "tags": {
-    "layer": "1",
-    "railway": "subway_entrance"
-  }
-},
-{
-  "type": "node",
-  "id": 13909377260,
-  "lat": 22.3163632,
-  "lon": 113.9360056,
-  "tags": {
-    "layer": "1",
-    "railway": "subway_entrance"
-  }
-},
-{
-  "type": "node",
-  "id": 13910356528,
-  "lat": 22.3159443,
-  "lon": 113.9367385,
-  "tags": {
-    "railway": "subway_entrance"
-  }
-},
-{
-  "type": "node",
-  "id": 13914065029,
-  "lat": 22.3165860,
-  "lon": 113.9364680,
-  "tags": {
-    "railway": "subway_entrance"
-  }
-},
-{
-  "type": "node",
-  "id": 13914065032,
-  "lat": 22.3153489,
-  "lon": 113.9369257,
-  "tags": {
-    "railway": "subway_entrance"
-  }
-},
-{
-  "type": "node",
-  "id": 13953869543,
-  "lat": 22.3965055,
-  "lon": 113.9736061,
-  "tags": {
-    "name": "的士站 Taxi Stand",
-    "name:en": "Taxi Stand",
-    "name:zh": "的士站",
-    "name:zh-Hans": "的士站",
-    "name:zh-Hant": "的士站",
-    "railway": "subway_entrance",
-    "ref": "F1",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 14022100401,
-  "lat": 22.3391157,
-  "lon": 114.2016043,
-  "tags": {
-    "entrance": "yes",
-    "entrance:use": "station",
-    "exit": "yes",
-    "location": "underground",
-    "opening_hours": "06:00-00:00",
-    "proposed:opening_hours": "24/7",
-    "public_transport": "entrance",
-    "railway": "subway_entrance",
-    "ref": "D",
-    "start_date": "2026-07-17",
-    "station": "train",
-    "subway": "yes",
-    "train": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 14029097703,
-  "lat": 22.3172091,
-  "lon": 114.1606910,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "C"
-  }
-},
-{
-  "type": "node",
-  "id": 14029097704,
-  "lat": 22.3171478,
-  "lon": 114.1607165,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "D"
-  }
-},
-{
-  "type": "node",
-  "id": 14029097707,
-  "lat": 22.3171977,
-  "lon": 114.1604937,
-  "tags": {
-    "noname": "yes",
-    "noref": "yes",
-    "railway": "subway_entrance",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 14030999390,
-  "lat": 22.3170826,
-  "lon": 114.1603474,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "E"
-  }
-},
-{
-  "type": "node",
-  "id": 14041077225,
-  "lat": 22.3183692,
-  "lon": 114.1599990,
-  "tags": {
-    "noname": "yes",
-    "noref": "yes",
-    "railway": "subway_entrance"
-  }
-},
-{
-  "type": "node",
-  "id": 14041077227,
-  "lat": 22.3181307,
-  "lon": 114.1591036,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "A2"
-  }
-},
-{
-  "type": "node",
-  "id": 14077001999,
-  "lat": 22.3037420,
-  "lon": 114.1645239,
-  "tags": {
-    "abutters": "railway;retail",
-    "entrance": "main",
-    "entrance:use": "station;retail",
-    "exit": "main",
-    "foot": "yes",
-    "indoor": "yes",
-    "level": "1;1",
-    "level:ref": "L1;1",
-    "name": "環球匯 International Gateway Centre",
-    "name:en": "International Gateway Centre",
-    "name:zh": "環球匯",
-    "public_transport": "entrance",
-    "railway": "subway_entrance",
-    "ref": "L",
-    "subway": "no",
-    "train": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 14079931908,
-  "lat": 22.2796868,
-  "lon": 114.2292980,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "D"
-  }
-},
-{
-  "type": "node",
-  "id": 14079932000,
-  "lat": 22.2791827,
-  "lon": 114.2294426,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "B"
-  }
-},
-{
-  "type": "node",
-  "id": 14115380417,
-  "lat": 22.3739137,
-  "lon": 114.1169800,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "A"
-  }
-},
-{
-  "type": "node",
-  "id": 14115380421,
-  "lat": 22.3733239,
-  "lon": 114.1182620,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "B"
-  }
-},
-{
-  "type": "node",
-  "id": 14352183525,
-  "lat": 22.2804764,
-  "lon": 114.1844403,
-  "tags": {
-    "elevator": "no",
-    "escalator": "yes",
-    "name": "崇光百貨 SOGO",
-    "name:en": "SOGO",
-    "name:zh": "崇光百貨",
-    "railway": "subway_entrance",
-    "ref": "D",
-    "steps": "yes",
-    "wheelchair": "no"
-  }
-},
-{
-  "type": "node",
-  "id": 14409966385,
-  "lat": 22.3562333,
-  "lon": 114.1274790,
-  "tags": {
-    "railway": "subway_entrance",
-    "ref": "B",
-    "wheelchair": "no"
-  }
-},
-{
-  "type": "node",
-  "id": 14503649868,
-  "lat": 22.3045304,
-  "lon": 114.1651743,
-  "tags": {
-    "abutters": "railway;retail",
-    "entrance": "yes",
-    "entrance:use": "station",
-    "exit": "yes",
-    "foot": "yes",
-    "indoor": "yes",
-    "level": "0",
-    "level:ref": "G",
-    "public_transport": "entrance",
-    "railway": "subway_entrance",
-    "ref": "P",
-    "start_date": "2026-12-18",
-    "station": "train",
-    "subway": "no",
-    "train": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 14503649870,
-  "lat": 22.3037491,
-  "lon": 114.1645455,
-  "tags": {
-    "abutters": "railway;retail",
-    "entrance": "yes",
-    "entrance:use": "station",
-    "exit": "yes",
-    "foot": "yes",
-    "indoor": "yes",
-    "level": "0",
-    "level:ref": "G",
-    "public_transport": "entrance",
-    "railway": "subway_entrance",
-    "ref": "E",
-    "start_date": "2026-12-18",
-    "station": "train",
-    "subway": "no",
-    "train": "yes"
   }
 }
 
